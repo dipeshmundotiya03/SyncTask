@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994826513240",
+    "project_id": "synctask-25797",
+    "storage_bucket": "synctask-25797.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994826513240:android:ac75e6763e508f9d5f932d",
+        "android_client_info": {
+          "package_name": "com.example.synctask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpgpPgl-2uoBVFSHHMuNuSXCJiqdmF9tM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
